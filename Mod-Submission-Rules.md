@@ -68,3 +68,6 @@ Further
   - Assembly instructions
   - Vendor links for specific parts (please don't use referral links)
 - Add an appropriate metadata.yml file for your mod. Refer [here](./How-to-build-a-metadata.yml-file) for instructions on how to create it.
+
+
+Thank you for taking the time to read these rules. Head over to the [submission tutorial](How-to-Submit-to-VoronUsers) to learn how you can add your mod to this repository and submit it for review.

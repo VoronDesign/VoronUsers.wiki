@@ -67,4 +67,4 @@ Further
   - BOM for your mod (if required)
   - Assembly instructions
   - Vendor links for specific parts (please don't use referral links)
-- Add an appropriate metadata.yml file for your mod. Refer [here](./metadata.yml) for instructions on how to create it.
+- Add an appropriate metadata.yml file for your mod. Refer [here](./How-to-build-a-metadata.yml-file) for instructions on how to create it.

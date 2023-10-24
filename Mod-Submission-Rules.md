@@ -5,7 +5,7 @@ Before submitting a mod, make sure it follows the following mod submission rules
 Each mod must adhere to the following rules to be eligible for VoronUsers:
 
 - Submitted mods must be compatible with at least one VoronDesign 3D printer
-- Mods must be original work by the author. When submitting the mod to this repository, the author confirms that he has not stolen this mod from another user or another website
+- Mods must be original work by the author. When submitting the mod to this repository, the author confirms that they have not stolen this mod from another user or another website
 - Mods in this repository are goverened by the repository license: [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html). If you do not agree with this license, please don't submit your mod here.
 - Mods must be tested by at least the author. Ideally, more users have built and tested your mod. Hop on our [discord](https://discord.gg/voron) to find testers! Please don't submit untested mods.
 - Mods may not represent slight modifications of existing mods/existing VoronDesign printer parts. (e.g. modded panel clips for a specific thickness of the enclosure panels, but no other changes)

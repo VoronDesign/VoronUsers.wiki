@@ -47,13 +47,17 @@ Further
         │   ├── IMG/
         │   │   ├── printed.jpg
         │   │   └── assembly_instructions.png
+        │   ├── OTHER/
+        │   │   ├── BOM.xlsx
+        │   │   └── assembly_instructions.pdf
         │   ├── README.md
         │   └── metadata.yml
         └── another_mod/
             ├── STL/
             │   └── part_1.stl
-            ├── CAD
-            ├── IMG
+            ├── CAD/
+            ├── IMG/
+            ├── OTHER/
             ├── README.md
             └── metadata.yml
 ```

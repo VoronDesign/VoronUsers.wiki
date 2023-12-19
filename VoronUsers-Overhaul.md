@@ -18,11 +18,11 @@ We're sad to see your mod go, but understand that you may not want to update you
 
 ### I'd like to resubmit
 We would be very happy to receive your PR on the new and improved VoronUsers. In order to make your mod compatible with the changes, please perform the following actions:
-1. Make sure your mod respects the [updated set of rules](https://github.com/VoronDesign/VoronUsers/wiki/Mod-Submission-Rules) for submissions. Some notable changes are:
+1. Make sure your mod respects the [updated set of rules](Mod-Submission-Rules) for submissions. Some notable changes are:
    1. All mods must include at least one CAD file 
    2. Whitespace is not allowed in file/folder names
    3. Mods must follow the `printer_mods/Author/mod_name` folder structure. Please refrain from adding additional depths of folders, or putting your mod files directly in your author folder.
-2. Create a `.metadata.yml` file for your mod. Please find [instructions here](https://github.com/VoronDesign/VoronUsers/wiki/How-to-build-a-metadata.yml-file). This file replaces the changes to the top-level readme and allows you to specify name, printer compatibility, provided CAD files, images, etc.
+2. Create a `.metadata.yml` file for your mod. Please find [instructions here](How-to-build-a-metadata.yml-file). This file replaces the changes to the top-level readme and allows you to specify name, printer compatibility, provided CAD files, images, etc.
 3. Sync your fork: Instructions to sync your fork can be found [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork). If you did not put your mod on a separate branch, you may encounter merge conflicts. 
   The easiest approach to solve this is to [delete your fork on github](https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository) as well as your local file copy (don't forget to back up your mod files first) and start from scratch 
    1. Fork the repo

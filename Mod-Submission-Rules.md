@@ -51,7 +51,7 @@ Further
         │   │   ├── BOM.xlsx
         │   │   └── assembly_instructions.pdf
         │   ├── README.md
-        │   └── metadata.yml
+        │   └── .metadata.yml
         └── another_mod/
             ├── STL/
             │   └── part_1.stl
@@ -59,7 +59,7 @@ Further
             ├── IMG/
             ├── OTHER/
             ├── README.md
-            └── metadata.yml
+            └── .metadata.yml
 ```
 - You can optionally indicate the color and quantity of printable parts:
   - Accent color: [a]_part_xyz.stl
@@ -71,7 +71,7 @@ Further
   - BOM for your mod (if required)
   - Assembly instructions
   - Vendor links for specific parts (please don't use referral links)
-- Add an appropriate metadata.yml file for your mod. Refer [here](./How-to-build-a-metadata.yml-file) for instructions on how to create it.
+- Add an appropriate `.metadata.yml` file for your mod. Refer [here](./How-to-build-a-metadata.yml-file) for instructions on how to create it.
 
 
 Thank you for taking the time to read these rules. Head over to the [submission tutorial](How-to-Submit-to-VoronUsers) to learn how you can add your mod to this repository and submit it for review.

@@ -24,7 +24,7 @@ Each mod must adhere to the following rules to be eligible for VoronUsers:
 In order to help users to find the appropriate files of your mod, please consider the following instructions when submitting your mod:
 
 First and foremost:
-- **All filenames and foldernames in VoronUsers must not have spaces in them!  Please stick to letters `a-zA-Z`, numbers `0-9`, underscores `_`, hyphens `-` and periods `.`**
+- **All filenames and foldernames in VoronUsers must not have spaces in them!  Please stick to letters `a-zA-Z`, numbers `0-9`, underscores `_`, hyphens `-`, brackets `[]()` and periods `.`**
 
 Further
 

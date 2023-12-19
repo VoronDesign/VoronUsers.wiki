@@ -14,7 +14,7 @@ Unfortunately, this means that we cannot bring along the currently open PRs and 
 ## My PR was just closed, what now?
 
 ### I don't want to resubmit
-We're sad to see your mod go, but understand that you may not want to update it and go through the hassle of resubmission. In this case, no further action from you is required.
+We're sad to see your mod go, but understand that you may not want to update it and go through the hassle of resubmission. In this case, no further action is required from your side.
 
 ### I'd like to resubmit
 We would be very happy to receive your PR on the new and improved VoronUsers. In order to make your mod compatible with the changes, please perform the following actions:

@@ -37,3 +37,9 @@ We would be very happy to receive your PR on the new and improved VoronUsers. In
 ### I have further questions or problems
 Feel free to reach out in the `#voronuser_mods` channel on the [VoronDesign discord](https://discord.gg/voron). We have formed a dedicated group of users (you can ping them using the `@GithubHelpers` role) who are happy to assist you with any issues and will also provide feedback for your mod.
 Please note that during the transition we might not be as efficient as we would like to be.
+
+### Closing remarks
+
+Once again I would like to thank you for your patience during this transition, and hope that the new and improved VoronUsers will help you share your mod with our community in a much easier and streamlined way!
+
+-Haribro

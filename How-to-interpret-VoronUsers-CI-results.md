@@ -20,7 +20,7 @@ The result of the CI will be indicated with one of the following label on your P
 - `CI: Issues identified`: The automated checks have identified issues with your submission, please check the results (see [Step 2](#step-2)) and fix them
 - `Warning: CI Error`: Something went wrong while performing automated checks. The github team will investigate and update you on the situation.
 
-### Step 2: 
+### Step 2: PR summary comment
 
 Upon completion of the CI, you will receive a comment in your pull request (this comment is updated everytime you make changes to your PR and the CI runs) with a check summary.
 
@@ -46,3 +46,9 @@ In the given example, the CI has failed, because two exceptions (one for STL cor
 ![image](https://github.com/VoronDesign/VoronUsers/assets/4352664/54192fa0-325d-4c51-ade6-dc5e922a8df6)
 
 As you can see, in both cases `main_body_rainbow_A.stl` caused an exception because the STL is not readable by the tools. The next course of action for the submitter is to examine the file, create a fix and update the PR accordingly.
+
+Further, our PR has also triggered some warnings. By expanding the `WARNING` section we can check them out:
+
+![image](https://github.com/VoronDesign/VoronUsers/assets/4352664/38a594fe-c804-4122-967a-2c75993fd949)
+
+As we can see, the rotation checker suggested new orientations, however, since they are obviously worse than the ones we submitted to this PR, we can safely ignore them.

@@ -17,7 +17,7 @@ These include:
 The result of the CI will be indicated with one of the following label on your PR:
 
 - `CI: Passed`: Congratulations, all checks have executed successfully
-- `CI: Issues identified`: The automated checks have identified issues with your submission, please check the results (see Step 2) and fix them
+- `CI: Issues identified`: The automated checks have identified issues with your submission, please check the results (see [Step 2](How-to-interpret-VoronUsers-CI-results#step-2)) and fix them
 - `Warning: CI Error`: Something went wrong while performing automated checks. The github team will investigate and update you on the situation.
 
 ### Step 2: 

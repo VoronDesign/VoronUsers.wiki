@@ -8,8 +8,8 @@ Each mod must adhere to the following rules to be eligible for VoronUsers:
 - Mods must be original work by the author. When submitting the mod to this repository, the author confirms that they have not stolen this mod from another user or another website
 - Mods in this repository are goverened by the repository license: [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html). If you do not agree with this license, please don't submit your mod here.
 - Mods must be tested, at least by the author. Ideally, more users have built and tested your mod. Hop on our [discord](https://discord.gg/voron) to find testers! Please don't submit untested mods.
-- Mods may not represent slight modifications of existing mods/existing VoronDesign printer parts. (e.g. modded panel clips for a specific thickness of the enclosure panels, but no other changes)
-- Please try to avoid mandatory use of glue or similar assembly methods. Try to stick to the existing fastener hardware and assembly methods of VoronDesign printers
+- Mods must not represent slight modifications of existing mods/existing VoronDesign printer parts. (e.g. inconsequential addition of chamfers/fillets or other changes that don't affect the functionality of a part in a meaningful way)
+- Avoid mandatory use of glue or similar assembly methods. Try to stick to the existing fastener hardware and assembly methods of VoronDesign printers
 - Mods must aim for the same standard that VoronDesign applies to their printers. As such:
   - Mod files must be provided as STL/OBJ and in at least one CAD format (e.g. STEP, IGES, F3D, etc.)
   - When submitting STLs, please try to submit them in binary format as this saves space, and allows to preview the STL files on GitHub
@@ -30,7 +30,7 @@ Further
 
 - To submit your mod, put it in the `printer_mods/` folder
 - Create a subfolder with your name in the appropriate folder, then create further subfolders for each of your mods
-- Ideally, your mod(s) has/have the following folder structure:
+- The following folder tree shows the preferred file layout of your mod. While deviations from this format can be discussed on a case-by-case basis, it is strongly encouraged to adhere to this structure to speed up the review process:
 ```
 .
 └── printer_mods/

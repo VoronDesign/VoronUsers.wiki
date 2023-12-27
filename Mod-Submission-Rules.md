@@ -11,7 +11,7 @@ Each mod must adhere to the following rules to be eligible for VoronUsers:
 - Mods must not represent slight modifications of existing mods/existing VoronDesign printer parts. (e.g. inconsequential addition of chamfers/fillets or other changes that don't affect the functionality of a part in a meaningful way)
 - Avoid mandatory use of glue or similar assembly methods. Try to stick to the existing fastener hardware and assembly methods of VoronDesign printers
 - Mods must aim for the same standard that VoronDesign applies to their printers. As such:
-  - Mod files must be provided as STL/OBJ and in at least one CAD format (e.g. STEP, IGES, F3D, etc., open formats like STEP are preferred)
+  - Mod files must be provided as STL/OBJ and in at least one CAD format (e.g. STEP, IGES, F3D, etc., **open formats like STEP are preferred**)
   - When submitting STLs, please try to submit them in binary format as this saves space, and allows to preview the STL files on GitHub
   - Printable mod files must be oriented in their intended printing orientation. You can use, e.g. PrusaSlicer to rotate your STLs correctly
   - Printable mod files must be printable without support. If supports are absolutely needed, they should be baked into the model as break-away supports.

@@ -19,6 +19,10 @@ discord_username: Haribro
 cad:
 - STEP/CAD_FILE_1.step
 - STEP/CAD_FILE_1.f360
+# The STL files for your mod, please provide them as a list. (Note that both STL and OBJ files are allowed here)
+stl:
+- STL/STL_FILE_1.stl
+- STL/STL_FILE_1.obj
 # The image files provided with your mod. These may be instructions you use in your README.md file, or other additional pictures.
 # **Note that the first image specified here will be used as cover image on mods.vorondesign.com**
 # All paths are relative to this .metadata.yml file.

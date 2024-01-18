@@ -26,6 +26,8 @@ In order to help users to find the appropriate files of your mod, please conside
 First and foremost:
 - **All filenames and foldernames in VoronUsers must not have spaces in them!  Please stick to letters `a-zA-Z`, numbers `0-9`, underscores `_`, hyphens `-`, brackets `[]()` and periods `.`**
 
+If you want to get a starting point for your mod, feel free to check out the [sample mod folder zip file](https://github.com/VoronDesign/VoronUsers/raw/main/sample_mod.zip). Simply unzip the contents over your local repository (make sure the `SAMPLE_AUTHOR` folder ends up in the `printer_mods` folder) and change folder names and contents accordingly.
+
 Further
 
 - To submit your mod, put it in the `printer_mods/` folder
@@ -70,6 +72,5 @@ Further
   - Assembly instructions
   - Vendor links for specific parts (please don't use referral links)
 - Add an appropriate `.metadata.yml` file for your mod. Refer [here](./How-to-build-a-metadata.yml-file) for instructions on how to create it.
-
 
 Thank you for taking the time to read these rules. Head over to the [submission tutorial](How-to-Submit-to-VoronUsers) to learn how you can add your mod to this repository and submit it for review.

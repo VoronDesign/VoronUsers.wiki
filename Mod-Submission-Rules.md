@@ -39,7 +39,7 @@ In order to help users to find the appropriate files of your mod, please conside
         │   ├── CAD/
         │   │   ├── step_file.step
         │   │   └── fusion.f3d
-        │   ├── IMG/
+        │   ├── Images/
         │   │   ├── printed.jpg
         │   │   └── assembly_instructions.png
         │   ├── OTHER/
@@ -51,7 +51,7 @@ In order to help users to find the appropriate files of your mod, please conside
             ├── STL/
             │   └── part_1.stl
             ├── CAD/
-            ├── IMG/
+            ├── Images/
             ├── OTHER/
             ├── README.md
             └── .metadata.yml

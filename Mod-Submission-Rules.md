@@ -7,7 +7,7 @@ Each mod must adhere to the following rules to be eligible for VoronUsers:
 - Submitted mods must be compatible with at least one VoronDesign 3D printer
 - Mods must be original work by the author. When submitting the mod to this repository, the author confirms that they have not stolen this mod from another user or another website
 - Mods in this repository are goverened by the repository license: [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html). If you do not agree with this license, please don't submit your mod here.
-- Mods must be tested, at least by the author. Ideally, more users have built and tested your mod. Hop on our [discord](https://discord.gg/voron) to find testers! Please don't submit untested mods.
+- Mods must be tested, at least by the author. Ideally, more users have built and tested your mod. Join the [VoronDesign Discord](https://discord.gg/voron) to find testers! Please don't submit untested mods.
 - Mods must not represent slight modifications of existing mods/existing VoronDesign printer parts. (e.g. inconsequential addition of chamfers/fillets or other changes that don't affect the functionality of a part in a meaningful way)
 - Avoid mandatory use of glue or similar assembly methods. Try to stick to the existing fastener hardware and assembly methods of VoronDesign printers
 - Mods must aim for the same standard that VoronDesign applies to their printers. As such:
@@ -69,6 +69,5 @@ In order to help users to find the appropriate files of your mod, please conside
   - Assembly instructions
   - Vendor links for specific parts (please don't use referral links)
 - Add an appropriate `.metadata.yml` file for your mod. Instructions for [creating a metadata.yml file](./How-to-build-a-metadata.yml-file) are on the wiki.
-- **All filenames and foldernames in VoronUsers must not have spaces in them!  Please stick to letters `a-zA-Z`, numbers `0-9`, underscores `_`, hyphens `-`, brackets `[]()` and periods `.`**
 
 Thank you for taking the time to read these rules. Head over to the [submission tutorial](How-to-Submit-to-VoronUsers) to learn how you can add your mod to this repository and submit it for review.

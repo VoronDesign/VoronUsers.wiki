@@ -57,7 +57,7 @@ In order to help users to find the appropriate files of your mod, please conside
             └── .metadata.yml
 ```
 - **All filenames and foldernames in VoronUsers must not have spaces in them!  Please stick to letters `a-zA-Z`, numbers `0-9`, underscores `_`, hyphens `-`, brackets `[]()` and periods `.`**
-- Please keep in mind that for file and folder names, capitalization matters!  Your links and metadata.yml must use the same capitalization your folders and files do.
+- Please keep in mind that for file and folder names, capitalization matters!  Your links and `.metadata.yml` must use the same capitalization your folders and files do.
 - You can optionally indicate the color and quantity of printable parts:
   - Accent color: [a]_part_xyz.stl
   - Opaque color (Blocks light): [o]_part_xyz.stl
